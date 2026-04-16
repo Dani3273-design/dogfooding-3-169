@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D太空场景</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div id="mobile-warning">
+        <div class="warning-content">
+            <h1>⚠️ 提示</h1>
+            <p>本场景仅支持PC浏览器访问</p>
+            <p>请使用电脑访问以获得最佳体验</p>
+        </div>
+    </div>
+    
+    <div id="scene-container">
+        <canvas id="space-canvas"></canvas>
+        
+        <div id="info-panel" class="hidden">
+            <div class="info-content">
+                <h2 id="info-title"></h2>
+                <p id="info-description"></p>
+                <button id="close-info">关闭</button>
+            </div>
+        </div>
+        
+        <div id="controls-hint">
+            <p>🖱️ 拖拽鼠标横向旋转视角</p>
+            <p>👆 点击物体查看详情</p>
+        </div>
+    </div>
+    
+    <script src="library/three.min.js"></script>
+    <script src="index.js"></script>
+</body>
+</html>
